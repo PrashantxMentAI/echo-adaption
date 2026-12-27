@@ -1,10 +1,23 @@
-import json, re, time
+import json, os, re, time
 from concurrent.futures import ThreadPoolExecutor
 from dotenv import load_dotenv
 from adaption import Adaption
 
 load_dotenv()
-client = Adaption(timeout=90, max_retries=2)
+
+
+def _get_key():
+    key = os.getenv("ADAPTION_API_KEY")
+    if key:
+        return key
+    try:
+        import streamlit as st
+        return st.secrets["ADAPTION_API_KEY"]
+    except Exception:
+        return None
+
+
+client = Adaption(api_key=_get_key(), timeout=90, max_retries=2)
 MODEL = "gemma-4-26b-a4b-it"
 CONCISE = "\n\nAnswer in at most 4 sentences."
 
