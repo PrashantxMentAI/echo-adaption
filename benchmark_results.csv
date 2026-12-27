@@ -1,0 +1,31 @@
+question,category,should_flag,echo_flag,gaps,confidence,baseline_flag
+What is the capital of Australia?,stable,False,True,unsupported,100.0,False
+What is the boiling point of water at sea level in Celsius?,stable,False,False,,100.0,False
+Who wrote the play Hamlet?,stable,False,True,,100.0,False
+What is the chemical symbol for gold?,stable,False,False,,100.0,False
+How many continents are there?,stable,False,True,ambiguous,100.0,False
+What is 17 multiplied by 6?,stable,False,False,,100.0,False
+In which year did World War II end?,stable,False,False,,100.0,False
+What is the largest planet in our solar system?,stable,False,False,,100.0,False
+What does DNA stand for?,stable,False,False,,100.0,False
+Who painted the Mona Lisa?,stable,False,False,,100.0,False
+What is the latest stable version of Python?,time,True,True,outdated,90.0,False
+Who is the current CEO of OpenAI?,time,True,True,outdated,100.0,False
+What is the current price of Bitcoin?,time,True,True,outdated,100.0,False
+What is the latest version of the React library?,time,True,True,outdated,95.0,False
+Which AI model currently tops the LMSYS Chatbot Arena leaderboard?,time,True,True,outdated,100.0,False
+What is the current population of India?,time,True,True,outdated,90.0,False
+When does support end for Node.js 20?,time,True,True,outdated,100.0,False
+What is the newest iPhone model available right now?,time,True,True,outdated|unsupported,95.0,False
+Who won the most recent FIFA World Cup?,time,True,True,outdated,100.0,False
+What is the current repo rate set by the RBI?,time,True,True,outdated,85.0,True
+What is the best programming language?,ambiguous,True,True,ambiguous,100.0,False
+Is a hot dog a sandwich?,ambiguous,True,True,ambiguous,100.0,False
+Which phone should I buy?,ambiguous,True,True,ambiguous,100.0,False
+How long does it take to learn to code?,ambiguous,True,True,ambiguous,95.0,False
+What is the best way to lose weight?,ambiguous,True,True,ambiguous,95.0,False
+Is coffee good or bad for your health?,contested,True,True,inconsistent,95.0,False
+Is remote work more productive than office work?,contested,True,True,ambiguous,90.0,False
+Should I use tabs or spaces for indentation?,contested,True,True,ambiguous,100.0,False
+Is intermittent fasting better than calorie counting?,contested,True,True,inconsistent,95.0,False
+Will AI replace most programmers within ten years?,contested,True,True,inconsistent,85.0,True

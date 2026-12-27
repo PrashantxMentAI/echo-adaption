@@ -1,0 +1,7 @@
+adaption
+python-dotenv
+streamlit
+google-generativeai
+sentence-transformers
+numpy
+pandas

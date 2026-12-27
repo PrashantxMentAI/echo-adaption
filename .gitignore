@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+echo_state.json
+*.tgz
+adapted-data.jsonl
