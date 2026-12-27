@@ -6,7 +6,7 @@ ECHO checks an AI's answer and shows which parts you can trust and which parts y
 
 
 
-Live demo: YOUR-LIVE-LINK
+Live demo: https://echo-adaption.streamlit.app/
 
 
 
