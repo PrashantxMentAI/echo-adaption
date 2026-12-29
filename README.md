@@ -8,6 +8,7 @@ ECHO checks an AI's answer and shows which parts you can trust and which parts y
 
 Live demo: https://echo-adaption.streamlit.app/
 
+If the app shows a sleep screen, click "Yes, get this app back up!" and wait about 30 seconds.
 
 
 ## What it does
