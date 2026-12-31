@@ -7,6 +7,7 @@ ECHO checks an AI's answer and shows which parts you can trust and which parts y
 
 
 Live demo: https://echo-adaption.streamlit.app/
+Demo video: https://youtu.be/uKmgG1EFdoA
 
 If the app shows a sleep screen, click "Yes, get this app back up!" and wait about 30 seconds.
 
@@ -98,5 +99,6 @@ streamlit run app.py
 
 
 Add your key to a `.env` file: `ADAPTION_API_KEY=your-key`
+
 
 
